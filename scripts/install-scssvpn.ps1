@@ -14,7 +14,7 @@ if (-not (Get-Command "tailscale" -ErrorAction SilentlyContinue)) {
 }
 
 # Login
-tailscale up --login-server="https://vpn-staff.scss.tcd.ie"
+tailscale up --login-server="https://vpn-staff.scss.tcd.ie" --accept-routes
 
 # Verify connection
 tailscale status
