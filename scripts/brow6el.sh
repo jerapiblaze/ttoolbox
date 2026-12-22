@@ -24,12 +24,6 @@ if [ "$1" == "--install" ]; then
 	echo "--> Brow6el Install: Done."
 	exit;
 fi
-if [ "$1" == "--docker-build" ]; then
-	# Find the dockerfile (brows6el.dockerfile)
-	dockerfile=$(find / -name "brow6el.dockerfile")
-	docker build -t jerapiblannett/brow6el:latest -f "$dockerfile" .
-	exit;
-fi
 if [ "$1" == "--docker" ]; then
 	docker run --rm -it jerapiblannett/brow6el:latest
 	exit;
