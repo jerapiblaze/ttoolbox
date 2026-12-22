@@ -24,6 +24,10 @@ if [ "$1" == "--install" ]; then
 	echo "--> Brow6el Install: Done."
 	exit;
 fi
+if [ "$1" == "--docker-build" ]; then
+	docker build -t jerapiblannett/brow6el:latest .
+	exit;
+fi
 if [ "$1" == "--docker" ]; then
 	docker run --rm -it jerapiblannett/brow6el:latest
 	exit;
