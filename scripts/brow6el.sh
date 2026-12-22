@@ -25,7 +25,9 @@ if [ "$1" == "--install" ]; then
 	exit;
 fi
 if [ "$1" == "--docker-build" ]; then
-	docker build -t jerapiblannett/brow6el:latest .
+	# Find the dockerfile (brows6el.dockerfile)
+	dockerfile=$(find / -name "brow6el.dockerfile")
+	docker build -t jerapiblannett/brow6el:latest -f "$dockerfile" .
 	exit;
 fi
 if [ "$1" == "--docker" ]; then
